@@ -29,23 +29,53 @@ assets:
   - {seq: 3, role: markers, filename: assets/KR1e0073_003-WYG.markers.yaml, hash: 'sha256:2406e42552169da4ba28c3beb3e5f0d09afe2768fb74bc6b6638ba79128d74b9'}
   - {seq: 4, role: markers, filename: assets/KR1e0073_004-WYG.markers.yaml, hash: 'sha256:bcd39e9fe0373a6ea0d58bbb56366658e61b56f172c8018064b602d02da8b5a1'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR1e0073_WYG_000-1a, span: [body, 0, 2175]}
+- ref:
+    seq: 0
+    marker_id: KR1e0073_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 2175
   label: juan 000
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR1e0073_WYG_001-1a, span: [body, 0, 8919]}
+- ref:
+    seq: 1
+    marker_id: KR1e0073_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 8919
   label: juan 001
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR1e0073_WYG_002-1a, span: [body, 0, 12174]}
+- ref:
+    seq: 2
+    marker_id: KR1e0073_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 12174
   label: juan 002
   type: section
   level: 1
-- ref: {seq: 3, marker_id: KR1e0073_WYG_003-1a, span: [body, 0, 16272]}
+- ref:
+    seq: 3
+    marker_id: KR1e0073_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 16272
   label: juan 003
   type: section
   level: 1
-- ref: {seq: 4, marker_id: KR1e0073_WYG_004-1a, span: [body, 0, 16793]}
+- ref:
+    seq: 4
+    marker_id: KR1e0073_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 16793
   label: juan 004
   type: section
   level: 1
